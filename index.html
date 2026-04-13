@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo - Ves3</title>
+    <script src="/script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="/Remove the backgroun – Kopi.png" type="image/x-icon">
+</head>
+<body>
+    <div id="popups">
+        <div id="new_type" class="popup">
+            <h3>Create a new Type</h3>
+            <div>
+                <input type="text" id="new_type_name">
+                <button class="submit" onclick="createType(), togglePopUp(1, 2)">Create</button>
+            </div>
+        </div>
+        <div id="new" class="popup">
+            <h3>Create a new ToDo</h3>
+            <div>
+                <input type="text" id="to_do_name">
+                <select name="type" id="type">
+                </select>
+                <button class="submit" onclick="addToDoList(), togglePopUp(2, 2)">Create</button>
+            </div>
+        </div>
+    </div>
+    <div id="nav">
+        <div id="nav_buttons">
+            <button id="new_pop_up" onclick="togglePopUp(2, 1)">Create a new ToDo</button>
+            <button id="new_type_pop_up" onclick="togglePopUp(1, 1)">Create a new type</button>
+            <select name="progress_search" id="progress_search" onchange="showCards()">
+                <option value="All">All</option>
+                <option value="Not_started">Not_started</option>
+                <option value="In_work">In_work</option>
+                <option value="Done">Done</option>
+            </select>
+        </div>
+        <img src="/Remove the backgroun – Kopi.png" alt="" id="logo">
+    </div>
+    <h1>Your todo's:</h1>
+    <div id="to_do_list" class="" >
+        
+    </div>  
+</body>
+</html>
